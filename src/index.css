@@ -1,0 +1,136 @@
+/* @import "tailwindcss"; */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main{
+    height: 100%;
+    width: 100%;
+    background-color: #888;
+    padding: 20px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    align-items: center;
+    
+}
+.cards{
+    height: 380px;
+    width: 300px;
+    background-color: white;
+    border-radius: 10px;
+
+   position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    
+}
+.cover{
+    height: 150px; 
+    width: 100%;
+
+padding: 8px;
+border-radius: 8px;
+
+
+
+}
+
+.cover img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px  ;
+    object-position: top;
+}
+.profile{
+    height: 85px;
+    width: 85px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: absolute;
+    top: 28%;
+    left: 33%;
+  
+   
+}
+.profile img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    
+}
+.des{
+    display: flex;
+    flex-direction: column;
+   margin-top: 40px;
+    text-align: center;
+    opacity: 0.8;
+    gap: 10px;
+    
+}
+.des h1{
+    font-size: 30px;
+    font-weight: 400;
+    
+}
+.des h3{
+    font-size: 16px;
+    font-weight: 500;
+}
+.des p{
+    font-size: 12px;
+    font-weight: 400;
+}
+.social{
+    width: 100%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ccc7c7;
+   
+   border-radius: 10px;
+   margin: 10px;
+    
+   
+}
+
+.counts{
+    width: fit-content;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0.9;
+    gap: 5px;
+}
+.counts span{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+button{
+    padding: 10px 20px;
+   
+    color: black;
+    border-radius: 10px;
+    border: none;
+    width: fit-content;
+    box-shadow: 0px 0px 60px white;
+    position: absolute;
+   top: 8%;
+   right: 5%;
+   font-weight: bold;
+   font-size: 15px;
+   z-index: 11;
+    
+}
